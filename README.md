@@ -10,6 +10,16 @@
 > **This is a research/portfolio prototype, not production software and not
 > affiliated with the Bank of Ghana.**
 
+## Live deployment (Sepolia testnet)
+
+The contract is deployed and running on the Ethereum **Sepolia** public testnet:
+
+- **Contract address:** `0x60Ce88F8E74782680558d6Bfa18E9d01D1CFF837`
+- **Explorer:** https://sepolia.etherscan.io/address/0x60Ce88F8E74782680558d6Bfa18E9d01D1CFF837
+
+Anyone can inspect its transactions and state on-chain. (Sepolia is a test
+network; the eCedi here carries no monetary value.)
+
 ---
 
 ## Why this project exists
