@@ -150,7 +150,7 @@ it on Etherscan.
 
 ## Author
 
-**Joseph Otoo** — PhD candidate, Applied Statistics; econometrics, machine
+**Joseph Otoo** — PhD Applied Statistics; econometrics, machine
 learning, and financial-data engineering.
 [ResearchGate](https://www.researchgate.net/profile/Joseph-Otoo) ·
 [Website](https://sites.google.com/view/josephotoo/home)
